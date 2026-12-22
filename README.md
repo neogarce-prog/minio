@@ -26,6 +26,7 @@ Red Hat does not support or endorse this mirror.
 | Bestandteil / component | Lizenz / licence | Quellcode / source code |
 |---|---|---|
 | `mc` RELEASE.2025-08-13T08-35-41Z (`7394ce0dd2a80935aded936b09fa12cbb3cb8096`) | AGPL-3.0 | https://github.com/neogarce-prog/mc/tree/RELEASE.2025-08-13T08-35-41Z |
+| Go-Module in `minio` und `mc` / Go modules in `minio` and `mc` (258) | je Modul / per module: AGPL-3.0, MPL-2.0, LGPL-3.0, EDL-1.0, Apache-2.0, MIT, BSD, …; Texte / texts: [CREDITS](../../blob/RELEASE.2025-09-07T16-13-09Z/CREDITS), [CREDITS mc](https://github.com/neogarce-prog/mc/blob/RELEASE.2025-08-13T08-35-41Z/CREDITS), [GO-NOTICES.txt](https://github.com/neogarce-prog/minio/releases/download/RELEASE.2025-09-07T16-13-09Z/GO-NOTICES.txt) | [go-module-sources.tar](https://github.com/neogarce-prog/minio/releases/download/RELEASE.2025-09-07T16-13-09Z/go-module-sources.tar) |
 | RPM-Pakete von Red Hat / Red Hat RPM packages (bash, coreutils, glibc, libgcc, libacl, libattr, libcap, libsepol, redhat-release, …) | je Paket / per package: GPL, LGPL, BSD, MIT, Public Domain | [16 Quellpakete / source packages](https://github.com/neogarce-prog/minio/releases/tag/RELEASE.2025-09-07T16-13-09Z) |
 | `curl` 8.11.0 | [curl](LICENSE-curl.txt) | https://github.com/curl/curl/tree/curl-8_11_0 |
 
