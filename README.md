@@ -21,6 +21,18 @@ micro; its license agreement is included unmodified as
 [`EULA_Red_Hat_Universal_Base_Image_English_20190422.pdf`](EULA_Red_Hat_Universal_Base_Image_English_20190422.pdf).
 Red Hat does not support or endorse this mirror.
 
+### Weitere Programme im Abbild / Other programs in the image
+
+| Bestandteil / component | Lizenz / licence | Quellcode / source code |
+|---|---|---|
+| `mc` RELEASE.2025-08-13T08-35-41Z (`7394ce0dd2a80935aded936b09fa12cbb3cb8096`) | AGPL-3.0 | https://github.com/neogarce-prog/mc/tree/RELEASE.2025-08-13T08-35-41Z |
+| RPM-Pakete von Red Hat / Red Hat RPM packages (bash, coreutils, glibc, libgcc, libacl, libattr, libcap, libsepol, redhat-release, …) | je Paket / per package: GPL, LGPL, BSD, MIT, Public Domain | [16 Quellpakete / source packages](https://github.com/neogarce-prog/minio/releases/tag/RELEASE.2025-09-07T16-13-09Z) |
+| `curl` 8.11.0 | [curl](LICENSE-curl.txt) | https://github.com/curl/curl/tree/curl-8_11_0 |
+
+Alle Programme sind unverändert. Pakete mit dem Zusatz „oder später“ werden nach Version 3 der GPL
+oder LGPL weitergegeben. / All programs are unmodified. Packages licensed "or later" are
+distributed under version 3 of the GPL or LGPL.
+
 ---
 
 > [!NOTE]
